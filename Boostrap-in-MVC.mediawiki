@@ -1,0 +1,15 @@
+Under Folder App_Start of your web application add two bootstrap elements, one for css under content and one for js file
+under scripts folder.
+
+Inside <b>BundleConfig.cs</b> under App_Start folder add the codes below inside <b>RegisterBundles</b> function:
+
+<source lang="html4strict">
+
+            bundles.Add(new ScriptBundle("~/bundles/bootstrap").Include(
+                      "~/Scripts/bootstrap.js",
+                      "~/Scripts/respond.js"));
+
+            bundles.Add(new StyleBundle("~/Content/css").Include(
+                      "~/Content/bootstrap.css",
+                      "~/Content/site.css"));
+</source>
