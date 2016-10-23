@@ -34,5 +34,5 @@ Tabs are created with ``<ul class="``<b>nav nav-tabs</b>``">:``
   `<li><a href="#">Menu 2</a></li>`<br />
   `<li><a href="#">Menu 3</a></li>`<br />
 `</ul>`<br />
-
+<h3>Pill Menu</h3>
 [[https://github.com/Johnson-TONG/CreditCard-Service/blob/master/WikiImages/PillMenu.PNG|alt=Pill Menu]]
