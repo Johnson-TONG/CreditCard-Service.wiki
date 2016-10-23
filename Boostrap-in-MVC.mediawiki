@@ -1,5 +1,5 @@
-Under Folder App_Start of your web application add two bootstrap elements, one for css under content and one for js file
-under scripts folder.
+Under Folder App_Start of your web application add two bootstrap elements, the <b>bootstrap.css</b>  for css file, 
+under content and one for the js file <b>bootstrap.js</b> under scripts folder.
 
 Inside <b>BundleConfig.cs</b> under App_Start folder add the codes below inside <b>RegisterBundles</b> function:
 
