@@ -12,7 +12,7 @@ The decimal number of 201805978 in byte format is <b>00001100 00000111 01010000 
 
 with the Hex format is : <b>0C 07 50 9A</br>
 
-> > byte[] bytes = BitConverter.GetBytes(201805978); </br />
+> > byte[] bytes = BitConverter.GetBytes(201805978); <br />
 > > Console.WriteLine("byte array: " + BitConverter.ToString(bytes)); <br />
 > > // Output: byte array: 9A-50-07-0C
 
