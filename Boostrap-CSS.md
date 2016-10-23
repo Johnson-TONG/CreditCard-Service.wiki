@@ -46,3 +46,7 @@ Pills Menu are created with `<ul class="nav nav-pills">`. Also mark the current 
   ``<li><a href="#">Menu 2</a></li>``<br />
   ``<li><a href="#">Menu 3</a></li>``<br />
 ``</ul>``<br />
+
+Pills can also be displayed vertically. Just add the<b> .nav-stacked class</b>:
+
+``<ul class="nav nav-pills nav-stacked">``<br />
