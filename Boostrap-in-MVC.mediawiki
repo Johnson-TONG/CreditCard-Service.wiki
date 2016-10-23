@@ -9,7 +9,20 @@ Inside <b>BundleConfig.cs</b> under App_Start folder add the codes below inside 
                       "~/Scripts/bootstrap.js",
                       "~/Scripts/respond.js"));
 
-            bundles.Add(new StyleBundle("~/Content/css").Include(
+            bundles.Add(new StyleBundle("~/Content/<b>css</b>").Include(
                       "~/Content/bootstrap.css",
                       "~/Content/site.css"));
+</source>
+
+Open the _Layout.cshtml file in Views >> Shared folder.
+From the <head>….</head> section, remove the styles sheet and the script renders.
+Add Style Render for both the Bootstrap minimized style sheet 
+(Styles.Render(“~/Content/<b>css</b>”)  below the </title> tag.
+<source lang="html4strict">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>@ViewBag.Title - Credit Card Service Application</title>
+        @Styles.Render("~/Content/css")        
+    </head>
 </source>
