@@ -34,4 +34,4 @@ Tabs are created with ``<ul class="``<b>nav nav-tabs</b>``">:``
   `<li><a href="#">Menu 2</a></li>`<br />
   `<li><a href="#">Menu 3</a></li>`<br />
 `</ul>`<br />
-![Pills Menu](C:\Users\johnson\Pictures\Capture.png)
+
