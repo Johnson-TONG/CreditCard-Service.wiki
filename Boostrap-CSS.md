@@ -1,3 +1,4 @@
+[[Boostrap in MVC]]
 <h3>Bootstrap Tabs and Pills</h3>
 If you want to create a horizontal <b>menu</b> , add the <b>.list-inline</b> class to ``<ul>``
 ``<div class="container">``<br />
