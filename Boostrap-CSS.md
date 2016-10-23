@@ -19,3 +19,19 @@ Tabs are created with ``<ul class="``<b>nav nav-tabs</b>``">:``
   `<li><a href="#">Menu 2</a></li>`<br >
   `<li><a href="#">Menu 3</a></li>`<br >
 `</ul>`<br >
+<h3>Tabs With Dropdown Menu</h3>
+`<ul class="nav nav-tabs">`<br />
+  `<li class="active"><a href="#">Home</a></li>`<br />
+  `<li class="dropdown">`<br />
+    `<a class="dropdown-toggle" data-toggle="dropdown" href="#">Menu 1`<br />
+    `<span class="caret"></span></a>`<br />
+    `<ul class="dropdown-menu">`<br />
+      `<li><a href="#">Submenu 1-1</a></li>`<br />
+      `<li><a href="#">Submenu 1-2</a></li>`<br />
+      `<li><a href="#">Submenu 1-3</a></li> `<br />
+    `</ul>`<br />
+  `</li>`<br />
+  `<li><a href="#">Menu 2</a></li>`<br />
+  `<li><a href="#">Menu 3</a></li>`<br />
+`</ul>`<br />
+![Pills Menu](C:\Users\johnson\Pictures\Capture.png)
