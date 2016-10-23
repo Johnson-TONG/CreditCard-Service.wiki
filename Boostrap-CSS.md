@@ -37,3 +37,12 @@ Tabs are created with ``<ul class="``<b>nav nav-tabs</b>``">:``
 `</ul>`<br />
 <h3>Pill Menu</h3>
 [[https://github.com/Johnson-TONG/CreditCard-Service/blob/master/WikiImages/PillMenu.PNG|alt=Pill Menu]]
+
+Pills Menu are created with `<ul class="nav nav-pills">`. Also mark the current page with `<li class="active">`<br />
+
+``<ul class="nav nav-pills">``<br />
+  ``<li class="active"><a href="#">Home</a></li>``<br />
+  ``<li><a href="#">Menu 1</a></li>``<br />
+  ``<li><a href="#">Menu 2</a></li>``<br />
+  ``<li><a href="#">Menu 3</a></li>``<br />
+``</ul>``<br />
