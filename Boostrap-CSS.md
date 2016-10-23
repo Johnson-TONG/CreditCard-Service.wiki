@@ -3,10 +3,10 @@ If you want to create a horizontal <b>menu</b> , add the <b>.list-inline</b> cla
 ``<div class="container">``<br />
   ``<h3>Inline List</h3>``<br >
   ``<ul class="``<b>list-inline</b>``">``<br >
-    ``<li><a href="#">Home</a></li>``<br >
-    ``<li><a href="#">Menu 1</a></li>``<br >
-    ``<li><a href="#">Menu 2</a></li>``<br >
-    ``<li><a href="#">Menu 3</a></li>``<br >
+        ``<li><a href="#">Home</a></li>``<br >
+        ``<li><a href="#">Menu 1</a></li>``<br >
+        ``<li><a href="#">Menu 2</a></li>``<br >
+        ``<li><a href="#">Menu 3</a></li>``<br >
   ``</ul>``<br >
 ``</div>``<br >
 <h3>Tabs</h3>
